@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "OBOSFont";
+  src: url("/font/OBOSText_Bold-s.p.03g6_2~iwztc-.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "OBOSFont Fallback";
+  src: local("Arial");
+  ascent-override: 94.78%;
+  descent-override: 26.22%;
+  line-gap-override: 0%;
+  size-adjust: 99.18%;
+}
